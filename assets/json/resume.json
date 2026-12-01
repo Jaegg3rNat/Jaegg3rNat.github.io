@@ -22,15 +22,23 @@
       }
     ]
   },
-  "work": [
+  "work": [{
+      "name": "Aix-Marseille Université",
+      "position": "Postdoctoral Researcher",
+      "url": "",
+      "startDate": "2027-01",
+      "endDate": "now",
+      "summary": "",
+      "highlights": ["Physics of biological systems, DyNaMo"]
+    },
     {
       "name": "IFISC - (UIB-CSIC)",
       "position": "Postdoctoral Researcher",
       "url": "https://ifisc.uib-csic.es/en/",
       "startDate": "2025-01",
-      "endDate": "now",
+      "endDate": "2026-12",
       "summary": "",
-      "highlights": [""]
+      "highlights": ["Complex Systems in Life and the Environment"]
     }
   ],
   "volunteer": [
@@ -51,7 +59,7 @@
       "location": "Rio de Janeiro, Brazil",
       "url": "http://www.posif.uerj.br/",
       "area": "Theoretical Physics, Quantum Field Theory",
-      "studyType": "PhD",
+      "studyType": "PhD in Physics",
       "startDate": "2020-09",
       "endDate": "2024-10",
       "score": "",
@@ -62,9 +70,20 @@
       "location": "Rio de Janeiro, Brazil",
       "url": "http://www.posif.uerj.br/",
       "area": "Theoretical Physics, Gravitation and Cosmology",
-      "studyType": "Master",
+      "studyType": "Master in Physics",
       "startDate": "2018-09",
       "endDate": "2020-08",
+      "score": "",
+      "_courses": ["Theory of Relativity"]
+    },
+    {
+      "institution": "Universidade do Estado do Rio de Janeiro",
+      "location": "Rio de Janeiro, Brazil",
+      "url": "http://www.posif.uerj.br/",
+      "area": "Theoretical Physics, Gravitation and Cosmology",
+      "studyType": "Bachelor in Physics",
+      "startDate": "2013-09",
+      "endDate": "2018-08",
       "score": "",
       "_courses": ["Theory of Relativity"]
     }

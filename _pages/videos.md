@@ -10,41 +10,48 @@ nav_order: 3
 
 
 
-## Proliferating Flocking
+## Proliferating Flocking PDE's
 
-<video controls width="100%">
+<video controls width="80%">
   <source src="/assets/video/prr_video2026.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
-### Density and Polarization flocking dynamics
 
 #### Description
+This simulation was performed in our paper. The simulation consists in simulating a system of coupled deterministic PDE's. 
 
-Numerical simulation of Density and Polarization fields showing expontaneous flocking behaviour
+On the left is the density field $\rho(x,t)$ and on the rigth the magnitude and orientation of the polarization field $P(x,t)$.
+
+The video shows a regime where Collective Flocking happens because of reprodution.
 
 ---
+## Proliferating Flocking Particle Simulation
 <video controls width="50%">
   <source src="/assets/video/SSF_phase.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-### Synchronous Particle Simulation
 
-### Description
+#### Description
+
+Synchronous Particle Simulation where the number of particles are not conserved. We show a flocking regime.
 
 ---
 
 ## Environmental Shear Flow
 
-<video controls width="100%">
+<video controls width="80%">
   <source src="/assets/video/CommPhy2025_v1.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
 #### Description
 
-Numerical simulation of Density field under vortex environemtal flow
+Numerical simulation of Density field PDE under vortex environemtal flow
+
 ---
+
+# Talks 
 
 [//]: # ## Example Video 
 
