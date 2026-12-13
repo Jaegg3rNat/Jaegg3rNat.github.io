@@ -39,6 +39,11 @@ layout: default
         {% if page.social %}
           <div class="social">
             <div class="contact-icons">{% include social.liquid %}</div>
+            <div class="text-center mt-2">
+                <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}" target="_blank" rel="noopener">
+               <i class="fa-solid fa-file-pdf"></i> Full CV
+                </a>
+            </div>
     
             <div class="contact-note">{{ site.contact_note }}</div>
           </div>

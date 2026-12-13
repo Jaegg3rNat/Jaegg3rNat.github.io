@@ -4,26 +4,24 @@
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
-        {%- if site.data.venues[entry.abbr] -%}
-          {% assign venue_style = null %}
-          {% if site.data.venues[entry.abbr].color != blank %}
-            {% assign venue_style = site.data.venues[entry.abbr].color | prepend: 'style="background-color:' | append: '"' %}
-          {%- endif -%}
-          <abbr
-            class="badge rounded w-100"
-            {% if venue_style %}
-              {{ venue_style }}
-            {% endif -%}
-          >
-            {% if site.data.venues[entry.abbr].url %}
-              <a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
-            {% else %}
-              <div>{{- entry.abbr -}}</div>
-            {% endif %}
-          </abbr>
-        {% else %}
-          <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
-        {% endif %}
+        {% assign venue = site.data.venues[entry.abbr] %}
+        {% assign badge_color = venue.color %}
+        {% comment %} No DOI and not a thesis = submitted: red badge {% endcomment %}
+        {% unless entry.doi or entry.abbr == 'Thesis' %}
+          {% assign badge_color = '#c62828' %}
+        {% endunless %}
+        <abbr
+          class="badge rounded w-100"
+          {% if badge_color %}
+            style="background-color:{{ badge_color }}"
+          {% endif %}
+        >
+          {% if venue.url %}
+            <a href="{{ venue.url }}">{{ entry.abbr }}</a>
+          {% else %}
+            <div>{{- entry.abbr -}}</div>
+          {% endif %}
+        </abbr>
       {% endif %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
